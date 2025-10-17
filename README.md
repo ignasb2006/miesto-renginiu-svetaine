@@ -16,3 +16,4 @@
 
 Admin email is "admin@kasvyksta.lt"
 Admin password is "admin123"
+You'll need to refresh to load unapproved cards after logging in
